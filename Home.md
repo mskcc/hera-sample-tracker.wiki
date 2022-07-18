@@ -90,7 +90,7 @@ npm run build-dev
 # for prod only
 npm run build-prod
 ```
-Then replace the old directory with the new one so that uwsgi is pointing to it, and reload it by touching the `ini` file. Try dev before prod.
+Then replace the old directory with the new one so that uwsgi is pointing to it, and reload it by touching the `ini` file. It may be helpful to temporarily stash the old directory until confidence in the new directory is achieved.
 
 # Making changes to the database
 
